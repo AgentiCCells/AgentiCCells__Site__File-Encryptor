@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-01",
+  "how": "scripts/privacy-check.mjs (headless Chromium, a fresh profile per page, the built site served locally and shown here with its live address; requests to any other host are blocked and counted)",
+  "pages": [
+    {
+      "page": "/",
+      "label": "/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-use/",
+      "label": "/how-to-use/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/how-to-use/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-it-works/",
+      "label": "/how-it-works/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/how-it-works/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/limits/",
+      "label": "/limits/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/limits/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/how-to-check/",
+      "label": "/how-to-check/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/how-to-check/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/faq/",
+      "label": "/faq/",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/faq/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/site.css",
+          "type": "stylesheet"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/file-encryptor/",
+      "label": "/en-gb/file-encryptor/ (the tool page)",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/en-gb/file-encryptor/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/_common/css/tools.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/_common/js/build-info.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/core/crypto/v1/v1.0/v1.0.0/sg-crypto.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        }
+      ]
+    },
+    {
+      "page": "/en-gb/file-encryptor/",
+      "label": "The tool, used once: encrypted a 1021-byte file and decrypted it back in the page; the bytes match, and Node's AES-256-GCM decrypts the .enc file too; 0 request(s) while using it",
+      "ok": true,
+      "cookies": 0,
+      "foreign": 0,
+      "requests": [
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/en-gb/file-encryptor/",
+          "type": "document"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/_common/css/tools.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/assets/frame.css",
+          "type": "stylesheet"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/_common/js/build-info.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/core/crypto/v1/v1.0/v1.0.0/sg-crypto.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "type": "script"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/tokens/v1/v1.0/v1.0.0/sg-tokens.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.css",
+          "type": "fetch"
+        },
+        {
+          "method": "GET",
+          "url": "https://file-encryptor.agenticcells.site/components/upload-dropzone/v1/v1.0/v1.0.0/sg-upload-dropzone.html",
+          "type": "fetch"
+        }
+      ]
+    }
+  ]
+}

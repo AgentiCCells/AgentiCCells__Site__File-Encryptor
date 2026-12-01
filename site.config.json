@@ -1,0 +1,15 @@
+{
+  "about": "The settings for this site. domain is the one setting for where it lives; hub.json live_address must match (the validator checks).",
+  "domain": "file-encryptor.agenticcells.site",
+  "name": "File Encryptor",
+  "card_line": "AES-256-GCM file encryption in your browser. No tracking.",
+  "hub": "https://tools.agenticcells.site",
+  "tool_page": "/en-gb/file-encryptor/",
+  "upstream": {
+    "source": "https://github.com/the-cyber-boardroom/SGraph-AI__Tools",
+    "commit": "a905a5cae8498d3f104234353b229c4c5c0af6e5"
+  },
+  "css_fixes": [
+    "below 480px the key field and its buttons wrap onto separate lines (upstream the tool page ran about 9px past a 375px screen)"
+  ]
+}
