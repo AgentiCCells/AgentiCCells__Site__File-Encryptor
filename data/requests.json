@@ -224,12 +224,12 @@
         },
         {
           "method": "GET",
-          "url": "https://file-encryptor.agenticcells.site/core/crypto/v1/v1.0/v1.0.0/sg-crypto.js",
+          "url": "https://file-encryptor.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
           "type": "script"
         },
         {
           "method": "GET",
-          "url": "https://file-encryptor.agenticcells.site/components/base/v1/v1.0/v1.0.0/sg-component.js",
+          "url": "https://file-encryptor.agenticcells.site/core/crypto/v1/v1.0/v1.0.0/sg-crypto.js",
           "type": "script"
         },
         {

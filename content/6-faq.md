@@ -21,7 +21,7 @@ Not with this tool. It always makes a random 256-bit key. A random key of that l
 
 ## How big a file can I encrypt?
 
-The tool holds the whole file in memory, so the limit depends on your device and browser. We encrypted a 200 MB file in a test; much larger files may fail. See [Limits](/limits/).
+The tool holds the whole file in memory, so the limit depends on your device and browser. We encrypted a 200 MB file in one test run on 1 December 2026 (a scratch script, not in this repository, so not repeatable from it); much larger files may fail. See [Limits](/limits/).
 
 ## Can someone decrypt my file without this site?
 

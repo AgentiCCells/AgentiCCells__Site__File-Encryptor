@@ -15,7 +15,7 @@ Copy the key and keep it somewhere safe (a password manager is a good place) **b
 
 ## File size
 
-The page reads the whole file into your browser's memory and encrypts it in one step, so it holds several copies at once (the original, the encrypted data, and the file being saved). Very large files may fail or make the tab run out of memory. The limit depends on your device and browser; the tool sets none and does not warn you. In our test on 1 December 2026, headless Chromium on a desktop computer encrypted a 200 MB file in about a second. We have not tested larger files, or phones.
+The page reads the whole file into your browser's memory and encrypts it in one step, so it holds several copies at once (the original, the encrypted data, and the file being saved). Very large files may fail or make the tab run out of memory. The limit depends on your device and browser; the tool sets none and does not warn you. In one test run on 1 December 2026 (a scratch script, not in this repository, so not repeatable from it), headless Chromium on a desktop computer encrypted a 200 MB file in about a second. We have not tested larger files, or phones.
 
 ## What it does not protect
 
